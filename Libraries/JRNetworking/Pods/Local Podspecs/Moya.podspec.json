@@ -1,0 +1,24 @@
+{
+  "name": "Moya",
+  "version": "15.0.0",
+  "summary": "Network abstraction layer written in Swift.",
+  "homepage": "https://github.com/Moya/Moya",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "Moya": "Moya contributors"
+  },
+  "source": {
+    "path": "."
+  },
+  "source_files": "Sources/Moya/**/*.swift",
+  "dependencies": {
+    "Alamofire": [
+
+    ]
+  },
+  "platforms": {
+    "ios": "15.0"
+  }
+}

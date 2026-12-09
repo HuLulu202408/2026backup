@@ -1,0 +1,35 @@
+PODS:
+  - Alamofire (5.12.2)
+  - Moya (15.0.0):
+    - Moya/Core (= 15.0.0)
+  - Moya/Core (15.0.0):
+    - Alamofire (~> 5.0)
+  - Moya/RxSwift (15.0.0):
+    - Moya/Core
+    - RxSwift (~> 6.0)
+  - RxSwift (6.9.0)
+  - SmartCodable (6.0.8):
+    - SmartCodable/Core (= 6.0.8)
+  - SmartCodable/Core (6.0.8)
+
+DEPENDENCIES:
+  - Moya
+  - Moya/RxSwift
+  - SmartCodable
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - Moya
+    - RxSwift
+    - SmartCodable
+
+SPEC CHECKSUMS:
+  Alamofire: c5f37d8f438dc1d7fd3ff767f2f80fd01ca381d7
+  Moya: 138f0573e53411fb3dc17016add0b748dfbd78ee
+  RxSwift: 31649ace6aceeb422e16ff71c60804f9c3281ed9
+  SmartCodable: db7f9dc94eb9022ede18adf5052772432c5286c7
+
+PODFILE CHECKSUM: b3c02b54b0448774145b5378c80ed27b6e9dcfb4
+
+COCOAPODS: 1.16.2

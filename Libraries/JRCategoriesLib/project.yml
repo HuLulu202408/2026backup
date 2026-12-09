@@ -1,0 +1,28 @@
+name: JRCategoriesLib
+options:
+  bundleIdPrefix: com.palingensis
+  deploymentTarget:
+    iOS: '15.0'
+targets:
+  JRCategoriesLib:
+    type: library.static
+    platform: iOS
+    deploymentTarget: '15.0'
+    sources:
+      - path: Sources/JRCategoriesLib
+    headers:
+      umbrella: Headers/JRCategoriesLib.h
+      public:
+        - Headers/JRCategoriesLib.h
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.palingensis.JRCategoriesLib
+        PRODUCT_NAME: JRCategoriesLib
+        SWIFT_VERSION: '5.0'
+        DEFINES_MODULE: YES
+        SKIP_INSTALL: NO
+        BUILD_LIBRARY_FOR_DISTRIBUTION: YES
+        SWIFT_OBJC_INTERFACE_HEADER_NAME: JRCategoriesLib-Swift.h
+        IPHONEOS_DEPLOYMENT_TARGET: '15.0'
+        CLANG_ENABLE_MODULES: YES
+        SWIFT_EMIT_LOC_STRINGS: NO

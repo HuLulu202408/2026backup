@@ -1,0 +1,19 @@
+{
+  "name": "SmartCodable",
+  "version": "6.0.8",
+  "summary": "Smart Codable support used by JRNetworking.",
+  "homepage": "https://github.com/chenyuhang/SmartCodable",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "SmartCodable": "open-source"
+  },
+  "source": {
+    "path": "."
+  },
+  "source_files": "Sources/SmartCodable/**/*.swift",
+  "platforms": {
+    "ios": "15.0"
+  }
+}

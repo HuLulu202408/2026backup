@@ -1,0 +1,27 @@
+PODS:
+  - Alamofire (5.12.2)
+  - Moya (15.0.0):
+    - Alamofire
+  - SmartCodable (6.0.8)
+
+DEPENDENCIES:
+  - Alamofire (from `Pods/Alamofire`)
+  - Moya (from `Pods/Moya`)
+  - SmartCodable (from `Pods/SmartCodable`)
+
+EXTERNAL SOURCES:
+  Alamofire:
+    :path: Pods/Alamofire
+  Moya:
+    :path: Pods/Moya
+  SmartCodable:
+    :path: Pods/SmartCodable
+
+SPEC CHECKSUMS:
+  Alamofire: e44d48ba26f284000173ec67f912688d47547aa7
+  Moya: d3530ed5c39e68a9471be201dc17c0bebcaf2c6c
+  SmartCodable: 6f1f69ccbefce9e9ca9dc4638e18041d7032a48d
+
+PODFILE CHECKSUM: 4502eb93a64bcd04f080e89ff79c5ffb553c52eb
+
+COCOAPODS: 1.16.2

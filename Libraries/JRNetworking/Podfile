@@ -1,0 +1,34 @@
+platform :ios, '15.0'
+
+install! 'cocoapods', :warn_for_unused_master_specs_repo => false
+
+# Xcode 27 writes objectVersion 110, while the installed xcodeproj release
+# can generate projects only through objectVersion 100. Keep this framework
+# project on the format that CocoaPods 1.16.2 can read and write.
+project_file = File.join(__dir__, 'JRNetworking.xcodeproj', 'project.pbxproj')
+if File.file?(project_file)
+  project_contents = File.read(project_file)
+  normalized_contents = project_contents
+    .gsub(/(^\s*objectVersion = )\d+(;)/) { "#{$1}77#{$2}" }
+    .gsub(/(^\s*preferredProjectObjectVersion = )\d+(;)/) { "#{$1}77#{$2}" }
+  File.write(project_file, normalized_contents) if normalized_contents != project_contents
+end
+
+pre_install do |installer|
+  compatible_object_version = 77
+
+  installer.aggregate_targets.map(&:user_project).compact.uniq.each do |project|
+    next unless project.object_version.to_i > compatible_object_version
+
+    project.instance_variable_set(:@object_version, compatible_object_version.to_s)
+    project.root_object.preferred_project_object_version = compatible_object_version.to_s
+  end
+end
+
+target 'JRNetworking' do
+  use_frameworks!
+  pod 'Alamofire', :path => 'Pods/Alamofire'
+  pod 'Moya', :path => 'Pods/Moya'
+  pod 'SmartCodable', :path => 'Pods/SmartCodable'
+
+end

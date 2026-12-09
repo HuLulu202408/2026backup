@@ -1,0 +1,6 @@
+framework module Pods_JRNetworking {
+  umbrella header "Pods-JRNetworking-umbrella.h"
+
+  export *
+  module * { export * }
+}

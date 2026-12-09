@@ -1,0 +1,24 @@
+{
+  "name": "Alamofire",
+  "version": "5.12.2",
+  "summary": "HTTP networking library for Swift.",
+  "homepage": "https://github.com/Alamofire/Alamofire",
+  "license": {
+    "type": "MIT"
+  },
+  "authors": {
+    "Alamofire Software Foundation": "info@alamofire.org"
+  },
+  "source": {
+    "path": "."
+  },
+  "source_files": "Source/**/*.swift",
+  "resource_bundles": {
+    "Alamofire": [
+      "Source/PrivacyInfo.xcprivacy"
+    ]
+  },
+  "platforms": {
+    "ios": "15.0"
+  }
+}
