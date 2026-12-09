@@ -1,0 +1,6 @@
+framework module AJNetConf {
+  umbrella header "AJNetConf.h"
+  export *
+
+  module * { export * }
+}

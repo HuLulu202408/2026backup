@@ -1,0 +1,297 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AJC00000000000000000001 /* AJNetConfBase.m in Sources */ = {isa = PBXBuildFile; fileRef = AJF00000000000000000003 /* AJNetConfBase.m */; };
+		AJC00000000000000000002 /* AJNetConfConstant.m in Sources */ = {isa = PBXBuildFile; fileRef = AJF00000000000000000005 /* AJNetConfConstant.m */; };
+		AJC00000000000000000003 /* AJNetConf.h in Headers */ = {isa = PBXBuildFile; fileRef = AJF00000000000000000001 /* AJNetConf.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AJC00000000000000000004 /* AJNetConfBase.h in Headers */ = {isa = PBXBuildFile; fileRef = AJF00000000000000000002 /* AJNetConfBase.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AJF00000000000000000001 /* AJNetConf.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetConf.h; sourceTree = "<group>"; };
+		AJF00000000000000000002 /* AJNetConfBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetConfBase.h; sourceTree = "<group>"; };
+		AJF00000000000000000003 /* AJNetConfBase.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetConfBase.m; sourceTree = "<group>"; };
+		AJF00000000000000000004 /* AJNetConfConstant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetConfConstant.h; sourceTree = "<group>"; };
+		AJF00000000000000000005 /* AJNetConfConstant.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetConfConstant.m; sourceTree = "<group>"; };
+		AJF00000000000000000006 /* AJNetConf.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AJNetConf.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AJP00000000000000000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AJG00000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				AJG00000000000000000002 /* AJNetConf */,
+				AJG00000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AJG00000000000000000002 /* AJNetConf */ = {
+			isa = PBXGroup;
+			children = (
+				AJF00000000000000000001 /* AJNetConf.h */,
+				AJF00000000000000000002 /* AJNetConfBase.h */,
+				AJF00000000000000000003 /* AJNetConfBase.m */,
+				AJG00000000000000000003 /* AJNetConfKit */,
+			);
+			path = AJNetConf;
+			sourceTree = "<group>";
+		};
+		AJG00000000000000000003 /* AJNetConfKit */ = {
+			isa = PBXGroup;
+			children = (
+				AJF00000000000000000004 /* AJNetConfConstant.h */,
+				AJF00000000000000000005 /* AJNetConfConstant.m */,
+			);
+			path = AJNetConfKit;
+			sourceTree = "<group>";
+		};
+		AJG00000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AJF00000000000000000006 /* AJNetConf.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		AJP00000000000000000001 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AJC00000000000000000004 /* AJNetConfBase.h in Headers */,
+				AJC00000000000000000003 /* AJNetConf.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		AJT00000000000000000001 /* AJNetConf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AJL00000000000000000002 /* Build configuration list for PBXNativeTarget "AJNetConf" */;
+			buildPhases = (
+				AJP00000000000000000001 /* Headers */,
+				AJP00000000000000000002 /* Sources */,
+				AJP00000000000000000003 /* Frameworks */,
+				AJP00000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AJNetConf;
+			productName = AJNetConf;
+			productReference = AJF00000000000000000006 /* AJNetConf.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AJP00000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					AJT00000000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = AJL00000000000000000001 /* Build configuration list for PBXProject "AJNetConf" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AJG00000000000000000001;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
+			productRefGroup = AJG00000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AJT00000000000000000001 /* AJNetConf */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AJP00000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AJP00000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AJC00000000000000000001 /* AJNetConfBase.m in Sources */,
+				AJC00000000000000000002 /* AJNetConfConstant.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AJB00000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		AJB00000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		AJB00000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AJNetConf;
+				PRODUCT_MODULE_NAME = AJNetConf;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AJB00000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AJNetConf;
+				PRODUCT_MODULE_NAME = AJNetConf;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AJL00000000000000000001 /* Build configuration list for PBXProject "AJNetConf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AJB00000000000000000001 /* Debug */,
+				AJB00000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AJL00000000000000000002 /* Build configuration list for PBXNativeTarget "AJNetConf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AJB00000000000000000003 /* Debug */,
+				AJB00000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AJP00000000000000000000 /* Project object */;
+}
