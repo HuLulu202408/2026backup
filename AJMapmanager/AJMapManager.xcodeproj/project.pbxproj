@@ -1,0 +1,389 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		060DC7C86874DE638573F67A /* AJMapManager.h in Headers */ = {isa = PBXBuildFile; fileRef = D970ACBC5A0058CE24A7677B /* AJMapManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0C3E7F448DAB14F296C857F1 /* AJMapModels.m in Sources */ = {isa = PBXBuildFile; fileRef = DAE2003B82FB38FAAD991267 /* AJMapModels.m */; };
+		1AE71D3A8E446CE5CCC9EE70 /* MapKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7B2DF709601A0E0ACCC37DCE /* MapKit.framework */; };
+		2193A6FB38C755BD8E7C73B4 /* AJMapManager.m in Sources */ = {isa = PBXBuildFile; fileRef = C4773A5F88CD9110CF396FD9 /* AJMapManager.m */; };
+		29C016707B1862EE0D848A4A /* CoreLocation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EF9BA41ADA53B4AC3DB6E62 /* CoreLocation.framework */; };
+		35F3940A2EF372BD98FB7351 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00786902A55953C200361DF /* UIKit.framework */; };
+		54A730283C9CCE87DC032533 /* AJMapCoordinateConverter.m in Sources */ = {isa = PBXBuildFile; fileRef = 646106483BEAB9AA342E8286 /* AJMapCoordinateConverter.m */; };
+		72DB4CE74BDB82E37403E7AF /* AJMapServiceArea.m in Sources */ = {isa = PBXBuildFile; fileRef = 44EB2D93325FE05D909136F1 /* AJMapServiceArea.m */; };
+		76152614CA0A18FC14398B38 /* AJMapManagerKit.h in Headers */ = {isa = PBXBuildFile; fileRef = 7E1C6C48F5B94330BCCDA414 /* AJMapManagerKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9751074CF5C8A8A147D097E6 /* AJMapProvider.h in Headers */ = {isa = PBXBuildFile; fileRef = 7B7F7C791BCEE521A192E622 /* AJMapProvider.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D9BC11DAEE7331AE7EC47A9D /* AJMapModels.h in Headers */ = {isa = PBXBuildFile; fileRef = 4B97FBE0C2E53BD75DD16B7A /* AJMapModels.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DBA3A4306A20CE08A2D90AF1 /* AJMapResourceProvider.h in Headers */ = {isa = PBXBuildFile; fileRef = 997E03969B3F7D05F82AFBE0 /* AJMapResourceProvider.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E3B114927869720B1EE82998 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3CD10D799E03AD1765E71B5D /* Foundation.framework */; };
+		FA3E89E3AC2FFA1D78628336 /* Network.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 785F11FA8B7DF1F9E57F9BF3 /* Network.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3CD10D799E03AD1765E71B5D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = "<group>"; };
+		3EF9BA41ADA53B4AC3DB6E62 /* CoreLocation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreLocation.framework; path = System/Library/Frameworks/CoreLocation.framework; sourceTree = "<group>"; };
+		44EB2D93325FE05D909136F1 /* AJMapServiceArea.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = AJMapServiceArea.m; sourceTree = "<group>"; };
+		4B97FBE0C2E53BD75DD16B7A /* AJMapModels.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AJMapModels.h; sourceTree = "<group>"; };
+		646106483BEAB9AA342E8286 /* AJMapCoordinateConverter.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = AJMapCoordinateConverter.m; sourceTree = "<group>"; };
+		6DD9842BD890B849B968329E /* AJMapCoordinateConverter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AJMapCoordinateConverter.h; sourceTree = "<group>"; };
+		785F11FA8B7DF1F9E57F9BF3 /* Network.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Network.framework; path = System/Library/Frameworks/Network.framework; sourceTree = "<group>"; };
+		7B2DF709601A0E0ACCC37DCE /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = "<group>"; };
+		7B7F7C791BCEE521A192E622 /* AJMapProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AJMapProvider.h; sourceTree = "<group>"; };
+		7E1C6C48F5B94330BCCDA414 /* AJMapManagerKit.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AJMapManagerKit.h; sourceTree = "<group>"; };
+		8419088314BE679A4DDCEDBB /* AJMapServiceArea.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AJMapServiceArea.h; sourceTree = "<group>"; };
+		8F7CE9B73AB1014A0B26C740 /* AJMapManager.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AJMapManager.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		997E03969B3F7D05F82AFBE0 /* AJMapResourceProvider.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AJMapResourceProvider.h; sourceTree = "<group>"; };
+		A1D4A9A0E9BA437AA5DDC9FE /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C4773A5F88CD9110CF396FD9 /* AJMapManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = AJMapManager.m; sourceTree = "<group>"; };
+		D00786902A55953C200361DF /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = "<group>"; };
+		D970ACBC5A0058CE24A7677B /* AJMapManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = AJMapManager.h; sourceTree = "<group>"; };
+		DAE2003B82FB38FAAD991267 /* AJMapModels.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = AJMapModels.m; sourceTree = "<group>"; };
+		E1F4E0BB5D5E4BBF9CA5A0E2 /* module.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.modulemap; path = module.modulemap; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		73EE8A3961686EE9D2FC4AE2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35F3940A2EF372BD98FB7351 /* UIKit.framework in Frameworks */,
+				1AE71D3A8E446CE5CCC9EE70 /* MapKit.framework in Frameworks */,
+				29C016707B1862EE0D848A4A /* CoreLocation.framework in Frameworks */,
+				E3B114927869720B1EE82998 /* Foundation.framework in Frameworks */,
+				FA3E89E3AC2FFA1D78628336 /* Network.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		089C804E651C618C1D263436 = {
+			isa = PBXGroup;
+			children = (
+				2B3C2928A050F03484DF67A0 /* Products */,
+				0A85948CFE588B053E4CA95C /* Frameworks */,
+				C1A68DAC1F0B5C4B2170BD5F /* AJMapManager */,
+			);
+			sourceTree = "<group>";
+		};
+		0A85948CFE588B053E4CA95C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D00786902A55953C200361DF /* UIKit.framework */,
+				7B2DF709601A0E0ACCC37DCE /* MapKit.framework */,
+				3EF9BA41ADA53B4AC3DB6E62 /* CoreLocation.framework */,
+				3CD10D799E03AD1765E71B5D /* Foundation.framework */,
+				785F11FA8B7DF1F9E57F9BF3 /* Network.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2B3C2928A050F03484DF67A0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8F7CE9B73AB1014A0B26C740 /* AJMapManager.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C1A68DAC1F0B5C4B2170BD5F /* AJMapManager */ = {
+			isa = PBXGroup;
+			children = (
+				A1D4A9A0E9BA437AA5DDC9FE /* Info.plist */,
+				E1F4E0BB5D5E4BBF9CA5A0E2 /* module.modulemap */,
+				6DD9842BD890B849B968329E /* AJMapCoordinateConverter.h */,
+				646106483BEAB9AA342E8286 /* AJMapCoordinateConverter.m */,
+				D970ACBC5A0058CE24A7677B /* AJMapManager.h */,
+				C4773A5F88CD9110CF396FD9 /* AJMapManager.m */,
+				7E1C6C48F5B94330BCCDA414 /* AJMapManagerKit.h */,
+				4B97FBE0C2E53BD75DD16B7A /* AJMapModels.h */,
+				DAE2003B82FB38FAAD991267 /* AJMapModels.m */,
+				7B7F7C791BCEE521A192E622 /* AJMapProvider.h */,
+				997E03969B3F7D05F82AFBE0 /* AJMapResourceProvider.h */,
+				8419088314BE679A4DDCEDBB /* AJMapServiceArea.h */,
+				44EB2D93325FE05D909136F1 /* AJMapServiceArea.m */,
+			);
+			name = AJMapManager;
+			path = AJMapManager;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		BB7E5ED6A5FE467A0543387F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				060DC7C86874DE638573F67A /* AJMapManager.h in Headers */,
+				76152614CA0A18FC14398B38 /* AJMapManagerKit.h in Headers */,
+				D9BC11DAEE7331AE7EC47A9D /* AJMapModels.h in Headers */,
+				9751074CF5C8A8A147D097E6 /* AJMapProvider.h in Headers */,
+				DBA3A4306A20CE08A2D90AF1 /* AJMapResourceProvider.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		CCF4A83A71AB966D5CBAB1D4 /* AJMapManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A7305ACE930DCF632E36361 /* Build configuration list for PBXNativeTarget "AJMapManager" */;
+			buildPhases = (
+				BB7E5ED6A5FE467A0543387F /* Headers */,
+				7B6642CAB1C78BD107D94A25 /* Sources */,
+				73EE8A3961686EE9D2FC4AE2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AJMapManager;
+			productName = AJMapManager;
+			productReference = 8F7CE9B73AB1014A0B26C740 /* AJMapManager.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF79491C55801918F27F5BE9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = 610AA8A596D33A161FF5246B /* Build configuration list for PBXProject "AJMapManager" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 089C804E651C618C1D263436;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 2B3C2928A050F03484DF67A0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CCF4A83A71AB966D5CBAB1D4 /* AJMapManager */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7B6642CAB1C78BD107D94A25 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54A730283C9CCE87DC032533 /* AJMapCoordinateConverter.m in Sources */,
+				2193A6FB38C755BD8E7C73B4 /* AJMapManager.m in Sources */,
+				0C3E7F448DAB14F296C857F1 /* AJMapModels.m in Sources */,
+				72DB4CE74BDB82E37403E7AF /* AJMapServiceArea.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		10E16867D2EE09230360C5FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		9150B636ACD937079EEA5A4E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = AJMapManager/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MACH_O_TYPE = staticlib;
+				MARKETING_VERSION = 1.0;
+				MODULEMAP_FILE = AJMapManager/module.modulemap;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.hajime.ajmapmanager;
+				PRODUCT_NAME = AJMapManager;
+				PRODUCT_MODULE_NAME = AJMapManager;
+				PUBLIC_HEADERS_FOLDER_PATH = "$(CONTENTS_FOLDER_PATH)/Headers";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B8ECE15F11DD391284CB1364 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				INFOPLIST_FILE = AJMapManager/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MACH_O_TYPE = staticlib;
+				MARKETING_VERSION = 1.0;
+				MODULEMAP_FILE = AJMapManager/module.modulemap;
+				OTHER_LDFLAGS = "-ObjC";
+				PRODUCT_BUNDLE_IDENTIFIER = com.hajime.ajmapmanager;
+				PRODUCT_NAME = AJMapManager;
+				PRODUCT_MODULE_NAME = AJMapManager;
+				PUBLIC_HEADERS_FOLDER_PATH = "$(CONTENTS_FOLDER_PATH)/Headers";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D5A31F8C43054BF8C5B01518 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A7305ACE930DCF632E36361 /* Build configuration list for PBXNativeTarget "AJMapManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9150B636ACD937079EEA5A4E /* Release */,
+				B8ECE15F11DD391284CB1364 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		610AA8A596D33A161FF5246B /* Build configuration list for PBXProject "AJMapManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10E16867D2EE09230360C5FC /* Debug */,
+				D5A31F8C43054BF8C5B01518 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AF79491C55801918F27F5BE9 /* Project object */;
+}

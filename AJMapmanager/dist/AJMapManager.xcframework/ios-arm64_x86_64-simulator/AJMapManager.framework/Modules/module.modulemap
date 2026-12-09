@@ -1,0 +1,6 @@
+framework module AJMapManager {
+  umbrella header "AJMapManagerKit.h"
+  export *
+
+  module * { export * }
+}
