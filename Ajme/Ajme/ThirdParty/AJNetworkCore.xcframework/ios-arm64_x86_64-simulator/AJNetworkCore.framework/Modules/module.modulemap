@@ -1,0 +1,6 @@
+framework module AJNetworkCore {
+  umbrella header "AJNetworkCore.h"
+  export *
+
+  module * { export * }
+}

@@ -1,0 +1,1522 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E57DA1D26707CA7DF32FF52 /* Pods_AjmeTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B47D75C1E018239F3BBDAF80 /* Pods_AjmeTests.framework */; };
+		770A0B8A30AA919200868D61 /* UIFont+brand.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0B8930AA919200868D61 /* UIFont+brand.m */; };
+		770A0B8D30AA97B000868D61 /* UIColor+brand.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0B8C30AA97B000868D61 /* UIColor+brand.m */; };
+		770A0B9030AA9E2000868D61 /* AJMapManager.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 770A0B8F30AA9E2000868D61 /* AJMapManager.framework */; };
+		770A0B9330AA9EB200868D61 /* SMDHomeController.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0B9230AA9EB200868D61 /* SMDHomeController.m */; };
+		770A0B9630AA9ECB00868D61 /* SMDLoginController.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0B9530AA9ECB00868D61 /* SMDLoginController.m */; };
+		770A0B9930AA9EDB00868D61 /* SMDMessageController.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0B9830AA9EDB00868D61 /* SMDMessageController.m */; };
+		770A0B9C30AA9EEC00868D61 /* SMDOrderController.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0B9B30AA9EEC00868D61 /* SMDOrderController.m */; };
+		770A0B9F30AA9EFF00868D61 /* SMDProfileController.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0B9E30AA9EFF00868D61 /* SMDProfileController.m */; };
+		770A0BA830AA9F6000868D61 /* SMDBaseWebController.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0BA730AA9F6000868D61 /* SMDBaseWebController.m */; };
+		770A0BAA30AAA29D00868D61 /* AJNetConf.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 770A0BA930AAA29D00868D61 /* AJNetConf.framework */; };
+		770A0BAB30AAA2F300868D61 /* AJNetworkCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77CE682F309C4216000FBF31 /* AJNetworkCore.xcframework */; };
+		770A0BAC30AAA2F300868D61 /* AJNetworkCore.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 77CE682F309C4216000FBF31 /* AJNetworkCore.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		770A0BAF30AB41E300868D61 /* SMDStatusVModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 770A0BAE30AB41E300868D61 /* SMDStatusVModel.m */; };
+		773D97C4309D7C480099BB9F /* AJNetStatusMonitor.m in Sources */ = {isa = PBXBuildFile; fileRef = 773D97C3309D7C480099BB9F /* AJNetStatusMonitor.m */; };
+		773D97C7309D83DF0099BB9F /* AJNetCoreAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 773D97C6309D83DF0099BB9F /* AJNetCoreAdapter.m */; };
+		773D97CA309DBAAD0099BB9F /* AJMEmptyView.m in Sources */ = {isa = PBXBuildFile; fileRef = 773D97C9309DBAAD0099BB9F /* AJMEmptyView.m */; };
+		773D98D4309DC57E0099BB9F /* Inter-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 773D98D2309DC57E0099BB9F /* Inter-Regular.ttf */; };
+		773D98D5309DC57E0099BB9F /* Inter-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 773D98D1309DC57E0099BB9F /* Inter-Medium.ttf */; };
+		773D98D6309DC57E0099BB9F /* Inter-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 773D98D0309DC57E0099BB9F /* Inter-Light.ttf */; };
+		773D98D7309DC57E0099BB9F /* Inter-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 773D98CE309DC57E0099BB9F /* Inter-Black.ttf */; };
+		773D98D8309DC57E0099BB9F /* Inter-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 773D98CF309DC57E0099BB9F /* Inter-Bold.ttf */; };
+		776DE6F4309B317100CED2D9 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 776DE6E0309B317100CED2D9 /* AppDelegate.m */; };
+		776DE6F5309B317100CED2D9 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 776DE6E5309B317100CED2D9 /* main.m */; };
+		776DE6F6309B317100CED2D9 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 776DE6E9309B317100CED2D9 /* SceneDelegate.m */; };
+		776DE6F7309B317100CED2D9 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 776DE6EB309B317100CED2D9 /* ViewController.m */; };
+		776DE6F8309B317100CED2D9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 776DE6E1309B317100CED2D9 /* Assets.xcassets */; };
+		776DE6FA309B317100CED2D9 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 776DE6E4309B317100CED2D9 /* LaunchScreen.storyboard */; };
+		776DE6FB309B317100CED2D9 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 776DE6E7309B317100CED2D9 /* Main.storyboard */; };
+		776DE6FE309B317B00CED2D9 /* AjmeUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 776DE6FC309B317B00CED2D9 /* AjmeUITests.m */; };
+		776DE701309B317B00CED2D9 /* AjmeTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 776DE6FF309B317B00CED2D9 /* AjmeTests.m */; };
+		7770D380309D3A7E00FF4DE3 /* AJNetSettingsMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D370309D3A7E00FF4DE3 /* AJNetSettingsMoudelService.m */; };
+		7770D381309D3A7E00FF4DE3 /* AJNetCouponMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D371309D3A7E00FF4DE3 /* AJNetCouponMoudelService.m */; };
+		7770D382309D3A7E00FF4DE3 /* AJNetMessageMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D374309D3A7E00FF4DE3 /* AJNetMessageMoudelService.m */; };
+		7770D383309D3A7E00FF4DE3 /* AJAPIResponseValidator.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D369309D3A7E00FF4DE3 /* AJAPIResponseValidator.m */; };
+		7770D384309D3A7E00FF4DE3 /* AJNetWalletMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D37B309D3A7E00FF4DE3 /* AJNetWalletMoudelService.m */; };
+		7770D385309D3A7E00FF4DE3 /* AJNetSafetyContactService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D376309D3A7E00FF4DE3 /* AJNetSafetyContactService.m */; };
+		7770D386309D3A7E00FF4DE3 /* AJAPIHostResolver.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D345309D3A7E00FF4DE3 /* AJAPIHostResolver.m */; };
+		7770D387309D3A7E00FF4DE3 /* AJNetAuthMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D36D309D3A7E00FF4DE3 /* AJNetAuthMoudelService.m */; };
+		7770D388309D3A7E00FF4DE3 /* AJAPIURLResolver.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D37D309D3A7E00FF4DE3 /* AJAPIURLResolver.m */; };
+		7770D389309D3A7E00FF4DE3 /* AJNetAPICoverageRegistry.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D347309D3A7E00FF4DE3 /* AJNetAPICoverageRegistry.m */; };
+		7770D38A309D3A7E00FF4DE3 /* AJNetSafetyMediaService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D377309D3A7E00FF4DE3 /* AJNetSafetyMediaService.m */; };
+		7770D38B309D3A7E00FF4DE3 /* AJNetDiagnosticsService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D372309D3A7E00FF4DE3 /* AJNetDiagnosticsService.m */; };
+		7770D38C309D3A7E00FF4DE3 /* AJNetHeaderInterceptor.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D349309D3A7E00FF4DE3 /* AJNetHeaderInterceptor.m */; };
+		7770D38D309D3A7E00FF4DE3 /* AJAPIBusinessResponse.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D368309D3A7E00FF4DE3 /* AJAPIBusinessResponse.m */; };
+		7770D38E309D3A7E00FF4DE3 /* AJAPIRequestFactory.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D366309D3A7E00FF4DE3 /* AJAPIRequestFactory.m */; };
+		7770D38F309D3A7E00FF4DE3 /* AJAPIModelMapper.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D36B309D3A7E00FF4DE3 /* AJAPIModelMapper.m */; };
+		7770D391309D3A7E00FF4DE3 /* AJNetUserMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D37A309D3A7E00FF4DE3 /* AJNetUserMoudelService.m */; };
+		7770D392309D3A7E00FF4DE3 /* AJNetComplaintService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D36F309D3A7E00FF4DE3 /* AJNetComplaintService.m */; };
+		7770D393309D3A7E00FF4DE3 /* AJNetAuthenticationProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D341309D3A7E00FF4DE3 /* AJNetAuthenticationProvider.m */; };
+		7770D394309D3A7E00FF4DE3 /* AJNetMapMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D373309D3A7E00FF4DE3 /* AJNetMapMoudelService.m */; };
+		7770D395309D3A7E00FF4DE3 /* AJHajiMeServiceSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D379309D3A7E00FF4DE3 /* AJHajiMeServiceSupport.m */; };
+		7770D396309D3A7E00FF4DE3 /* AJNetBlacklistMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D36E309D3A7E00FF4DE3 /* AJNetBlacklistMoudelService.m */; };
+		7770D397309D3A7E00FF4DE3 /* AJNetOrderMoudelService.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D375309D3A7E00FF4DE3 /* AJNetOrderMoudelService.m */; };
+		7770D398309D3A7E00FF4DE3 /* AJNetTokenStore.m in Sources */ = {isa = PBXBuildFile; fileRef = 7770D342309D3A7E00FF4DE3 /* AJNetTokenStore.m */; };
+		77CE6834309C44BD000FBF31 /* AJMAppConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE6833309C44BD000FBF31 /* AJMAppConfig.m */; };
+		77CE6937309C4EF6000FBF31 /* AJMAnalyticsAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE6936309C4EF6000FBF31 /* AJMAnalyticsAdapter.m */; };
+		77CE693D309C595B000FBF31 /* AJMMapAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE693C309C595B000FBF31 /* AJMMapAdapter.m */; };
+		77CE6943309C5F29000FBF31 /* AJBDMapProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE6942309C5F29000FBF31 /* AJBDMapProvider.m */; };
+		77CE6946309C623E000FBF31 /* AJBDMapSrcProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE6945309C623E000FBF31 /* AJBDMapSrcProvider.m */; };
+		77CE6AE5309C68FA000FBF31 /* GCJ02.json in Resources */ = {isa = PBXBuildFile; fileRef = 77CE6AE3309C68FA000FBF31 /* GCJ02.json */; };
+		77CE6BE6309C6FD7000FBF31 /* AJMBaseController.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE6BE5309C6FD7000FBF31 /* AJMBaseController.m */; };
+		77CE6BE9309C7005000FBF31 /* AJMNavigationController.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE6BE8309C7005000FBF31 /* AJMNavigationController.m */; };
+		77CE6BEC309C702E000FBF31 /* AJMTabBarController.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE6BEB309C702E000FBF31 /* AJMTabBarController.m */; };
+		77CE6C01309C89E0000FBF31 /* AJMNetCoreProvider.m in Sources */ = {isa = PBXBuildFile; fileRef = 77CE6C00309C89E0000FBF31 /* AJMNetCoreProvider.m */; };
+		B25FBB9B537CEC93E10F1671 /* Pods_Ajme.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5601CB2EB4930C7DBBB5B789 /* Pods_Ajme.framework */; };
+		EC32187D953C11A1689A5B8C /* Pods_Ajme_AjmeUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9BC1800A6477D0A333BF737D /* Pods_Ajme_AjmeUITests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		776DE56C309B2DD000CED2D9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 776DE548309B2DCE00CED2D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 776DE54F309B2DCE00CED2D9;
+			remoteInfo = Ajme;
+		};
+		776DE576309B2DD000CED2D9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 776DE548309B2DCE00CED2D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 776DE54F309B2DCE00CED2D9;
+			remoteInfo = Ajme;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		77CE6C03309C89E0000FBF31 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				770A0BAC30AAA2F300868D61 /* AJNetworkCore.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0C5A85B03388084716CFC953 /* Pods-AjmeTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AjmeTests.debug.xcconfig"; path = "Target Support Files/Pods-AjmeTests/Pods-AjmeTests.debug.xcconfig"; sourceTree = "<group>"; };
+		2AB5B3E66A25D4C649E081CF /* Pods-Ajme.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ajme.debug.xcconfig"; path = "Target Support Files/Pods-Ajme/Pods-Ajme.debug.xcconfig"; sourceTree = "<group>"; };
+		5601CB2EB4930C7DBBB5B789 /* Pods_Ajme.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ajme.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		73B6C6A7F8144B582052F444 /* Pods-AjmeTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AjmeTests.release.xcconfig"; path = "Target Support Files/Pods-AjmeTests/Pods-AjmeTests.release.xcconfig"; sourceTree = "<group>"; };
+		770A0B8830AA919200868D61 /* UIFont+brand.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "UIFont+brand.h"; sourceTree = "<group>"; };
+		770A0B8930AA919200868D61 /* UIFont+brand.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "UIFont+brand.m"; sourceTree = "<group>"; };
+		770A0B8B30AA97B000868D61 /* UIColor+brand.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "UIColor+brand.h"; sourceTree = "<group>"; };
+		770A0B8C30AA97B000868D61 /* UIColor+brand.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "UIColor+brand.m"; sourceTree = "<group>"; };
+		770A0B8F30AA9E2000868D61 /* AJMapManager.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AJMapManager.framework; sourceTree = "<group>"; };
+		770A0B9130AA9EB200868D61 /* SMDHomeController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SMDHomeController.h; sourceTree = "<group>"; };
+		770A0B9230AA9EB200868D61 /* SMDHomeController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SMDHomeController.m; sourceTree = "<group>"; };
+		770A0B9430AA9ECB00868D61 /* SMDLoginController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SMDLoginController.h; sourceTree = "<group>"; };
+		770A0B9530AA9ECB00868D61 /* SMDLoginController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SMDLoginController.m; sourceTree = "<group>"; };
+		770A0B9730AA9EDB00868D61 /* SMDMessageController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SMDMessageController.h; sourceTree = "<group>"; };
+		770A0B9830AA9EDB00868D61 /* SMDMessageController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SMDMessageController.m; sourceTree = "<group>"; };
+		770A0B9A30AA9EEC00868D61 /* SMDOrderController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SMDOrderController.h; sourceTree = "<group>"; };
+		770A0B9B30AA9EEC00868D61 /* SMDOrderController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SMDOrderController.m; sourceTree = "<group>"; };
+		770A0B9D30AA9EFF00868D61 /* SMDProfileController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SMDProfileController.h; sourceTree = "<group>"; };
+		770A0B9E30AA9EFF00868D61 /* SMDProfileController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SMDProfileController.m; sourceTree = "<group>"; };
+		770A0BA630AA9F6000868D61 /* SMDBaseWebController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SMDBaseWebController.h; sourceTree = "<group>"; };
+		770A0BA730AA9F6000868D61 /* SMDBaseWebController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SMDBaseWebController.m; sourceTree = "<group>"; };
+		770A0BA930AAA29D00868D61 /* AJNetConf.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AJNetConf.framework; sourceTree = "<group>"; };
+		770A0BAD30AB41E300868D61 /* SMDStatusVModel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SMDStatusVModel.h; sourceTree = "<group>"; };
+		770A0BAE30AB41E300868D61 /* SMDStatusVModel.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SMDStatusVModel.m; sourceTree = "<group>"; };
+		773D97C2309D7C480099BB9F /* AJNetStatusMonitor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetStatusMonitor.h; sourceTree = "<group>"; };
+		773D97C3309D7C480099BB9F /* AJNetStatusMonitor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetStatusMonitor.m; sourceTree = "<group>"; };
+		773D97C5309D83DF0099BB9F /* AJNetCoreAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetCoreAdapter.h; sourceTree = "<group>"; };
+		773D97C6309D83DF0099BB9F /* AJNetCoreAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetCoreAdapter.m; sourceTree = "<group>"; };
+		773D97C8309DBAAD0099BB9F /* AJMEmptyView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJMEmptyView.h; sourceTree = "<group>"; };
+		773D97C9309DBAAD0099BB9F /* AJMEmptyView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJMEmptyView.m; sourceTree = "<group>"; };
+		773D98CE309DC57E0099BB9F /* Inter-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Black.ttf"; sourceTree = "<group>"; };
+		773D98CF309DC57E0099BB9F /* Inter-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Bold.ttf"; sourceTree = "<group>"; };
+		773D98D0309DC57E0099BB9F /* Inter-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Light.ttf"; sourceTree = "<group>"; };
+		773D98D1309DC57E0099BB9F /* Inter-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Medium.ttf"; sourceTree = "<group>"; };
+		773D98D2309DC57E0099BB9F /* Inter-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Inter-Regular.ttf"; sourceTree = "<group>"; };
+		776DE550309B2DCE00CED2D9 /* Ajme.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ajme.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		776DE56B309B2DD000CED2D9 /* AjmeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AjmeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		776DE575309B2DD000CED2D9 /* AjmeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AjmeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		776DE6DF309B317100CED2D9 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		776DE6E0309B317100CED2D9 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		776DE6E1309B317100CED2D9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		776DE6E2309B317100CED2D9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		776DE6E3309B317100CED2D9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		776DE6E5309B317100CED2D9 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		776DE6E6309B317100CED2D9 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		776DE6E8309B317100CED2D9 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		776DE6E9309B317100CED2D9 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		776DE6EA309B317100CED2D9 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		776DE6EB309B317100CED2D9 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		776DE6FC309B317B00CED2D9 /* AjmeUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AjmeUITests.m; sourceTree = "<group>"; };
+		776DE6FF309B317B00CED2D9 /* AjmeTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AjmeTests.m; sourceTree = "<group>"; };
+		7770D341309D3A7E00FF4DE3 /* AJNetAuthenticationProvider.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetAuthenticationProvider.m; sourceTree = "<group>"; };
+		7770D342309D3A7E00FF4DE3 /* AJNetTokenStore.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetTokenStore.m; sourceTree = "<group>"; };
+		7770D345309D3A7E00FF4DE3 /* AJAPIHostResolver.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJAPIHostResolver.m; sourceTree = "<group>"; };
+		7770D347309D3A7E00FF4DE3 /* AJNetAPICoverageRegistry.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetAPICoverageRegistry.m; sourceTree = "<group>"; };
+		7770D349309D3A7E00FF4DE3 /* AJNetHeaderInterceptor.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetHeaderInterceptor.m; sourceTree = "<group>"; };
+		7770D34B309D3A7E00FF4DE3 /* AJBusinessAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJBusinessAdapter.h; sourceTree = "<group>"; };
+		7770D34C309D3A7E00FF4DE3 /* AJNetAPICoverageRegistry.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetAPICoverageRegistry.h; sourceTree = "<group>"; };
+		7770D34D309D3A7E00FF4DE3 /* AJNetAuthenticationProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetAuthenticationProvider.h; sourceTree = "<group>"; };
+		7770D34E309D3A7E00FF4DE3 /* AJNetAuthMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetAuthMoudelService.h; sourceTree = "<group>"; };
+		7770D34F309D3A7E00FF4DE3 /* AJNetBlacklistMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetBlacklistMoudelService.h; sourceTree = "<group>"; };
+		7770D350309D3A7E00FF4DE3 /* AJAPIBusinessResponse.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJAPIBusinessResponse.h; sourceTree = "<group>"; };
+		7770D351309D3A7E00FF4DE3 /* AJNetComplaintService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetComplaintService.h; sourceTree = "<group>"; };
+		7770D352309D3A7E00FF4DE3 /* AJNetSettingsMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetSettingsMoudelService.h; sourceTree = "<group>"; };
+		7770D353309D3A7E00FF4DE3 /* AJNetCouponMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetCouponMoudelService.h; sourceTree = "<group>"; };
+		7770D354309D3A7E00FF4DE3 /* AJNetDiagnosticsService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetDiagnosticsService.h; sourceTree = "<group>"; };
+		7770D356309D3A7E00FF4DE3 /* AJNetHeaderInterceptor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetHeaderInterceptor.h; sourceTree = "<group>"; };
+		7770D357309D3A7E00FF4DE3 /* AJAPIHostResolver.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJAPIHostResolver.h; sourceTree = "<group>"; };
+		7770D358309D3A7E00FF4DE3 /* AJNetMapMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetMapMoudelService.h; sourceTree = "<group>"; };
+		7770D359309D3A7E00FF4DE3 /* AJNetMessageMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetMessageMoudelService.h; sourceTree = "<group>"; };
+		7770D35A309D3A7E00FF4DE3 /* AJAPIModelMapper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJAPIModelMapper.h; sourceTree = "<group>"; };
+		7770D35B309D3A7E00FF4DE3 /* AJNetOrderMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetOrderMoudelService.h; sourceTree = "<group>"; };
+		7770D35C309D3A7E00FF4DE3 /* AJAPIRequestFactory.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJAPIRequestFactory.h; sourceTree = "<group>"; };
+		7770D35D309D3A7E00FF4DE3 /* AJAPIResponseValidator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJAPIResponseValidator.h; sourceTree = "<group>"; };
+		7770D35E309D3A7E00FF4DE3 /* AJNetSafetyContactService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetSafetyContactService.h; sourceTree = "<group>"; };
+		7770D35F309D3A7E00FF4DE3 /* AJNetSafetyMediaService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetSafetyMediaService.h; sourceTree = "<group>"; };
+		7770D360309D3A7E00FF4DE3 /* AJAPIService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJAPIService.h; sourceTree = "<group>"; };
+		7770D361309D3A7E00FF4DE3 /* AJNetTokenStore.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetTokenStore.h; sourceTree = "<group>"; };
+		7770D362309D3A7E00FF4DE3 /* AJAPIURLResolver.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJAPIURLResolver.h; sourceTree = "<group>"; };
+		7770D363309D3A7E00FF4DE3 /* AJNetUserMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetUserMoudelService.h; sourceTree = "<group>"; };
+		7770D364309D3A7E00FF4DE3 /* AJNetWalletMoudelService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJNetWalletMoudelService.h; sourceTree = "<group>"; };
+		7770D366309D3A7E00FF4DE3 /* AJAPIRequestFactory.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJAPIRequestFactory.m; sourceTree = "<group>"; };
+		7770D368309D3A7E00FF4DE3 /* AJAPIBusinessResponse.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJAPIBusinessResponse.m; sourceTree = "<group>"; };
+		7770D369309D3A7E00FF4DE3 /* AJAPIResponseValidator.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJAPIResponseValidator.m; sourceTree = "<group>"; };
+		7770D36B309D3A7E00FF4DE3 /* AJAPIModelMapper.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJAPIModelMapper.m; sourceTree = "<group>"; };
+		7770D36D309D3A7E00FF4DE3 /* AJNetAuthMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetAuthMoudelService.m; sourceTree = "<group>"; };
+		7770D36E309D3A7E00FF4DE3 /* AJNetBlacklistMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetBlacklistMoudelService.m; sourceTree = "<group>"; };
+		7770D36F309D3A7E00FF4DE3 /* AJNetComplaintService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetComplaintService.m; sourceTree = "<group>"; };
+		7770D370309D3A7E00FF4DE3 /* AJNetSettingsMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetSettingsMoudelService.m; sourceTree = "<group>"; };
+		7770D371309D3A7E00FF4DE3 /* AJNetCouponMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetCouponMoudelService.m; sourceTree = "<group>"; };
+		7770D372309D3A7E00FF4DE3 /* AJNetDiagnosticsService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetDiagnosticsService.m; sourceTree = "<group>"; };
+		7770D373309D3A7E00FF4DE3 /* AJNetMapMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetMapMoudelService.m; sourceTree = "<group>"; };
+		7770D374309D3A7E00FF4DE3 /* AJNetMessageMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetMessageMoudelService.m; sourceTree = "<group>"; };
+		7770D375309D3A7E00FF4DE3 /* AJNetOrderMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetOrderMoudelService.m; sourceTree = "<group>"; };
+		7770D376309D3A7E00FF4DE3 /* AJNetSafetyContactService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetSafetyContactService.m; sourceTree = "<group>"; };
+		7770D377309D3A7E00FF4DE3 /* AJNetSafetyMediaService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetSafetyMediaService.m; sourceTree = "<group>"; };
+		7770D378309D3A7E00FF4DE3 /* AJHajiMeServiceSupport.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJHajiMeServiceSupport.h; sourceTree = "<group>"; };
+		7770D379309D3A7E00FF4DE3 /* AJHajiMeServiceSupport.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJHajiMeServiceSupport.m; sourceTree = "<group>"; };
+		7770D37A309D3A7E00FF4DE3 /* AJNetUserMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetUserMoudelService.m; sourceTree = "<group>"; };
+		7770D37B309D3A7E00FF4DE3 /* AJNetWalletMoudelService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJNetWalletMoudelService.m; sourceTree = "<group>"; };
+		7770D37D309D3A7E00FF4DE3 /* AJAPIURLResolver.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJAPIURLResolver.m; sourceTree = "<group>"; };
+		77CE682F309C4216000FBF31 /* AJNetworkCore.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = AJNetworkCore.xcframework; sourceTree = "<group>"; };
+		77CE6832309C44BD000FBF31 /* AJMAppConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJMAppConfig.h; sourceTree = "<group>"; };
+		77CE6833309C44BD000FBF31 /* AJMAppConfig.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJMAppConfig.m; sourceTree = "<group>"; };
+		77CE6935309C4EF6000FBF31 /* AJMAnalyticsAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJMAnalyticsAdapter.h; sourceTree = "<group>"; };
+		77CE6936309C4EF6000FBF31 /* AJMAnalyticsAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJMAnalyticsAdapter.m; sourceTree = "<group>"; };
+		77CE6938309C56E1000FBF31 /* PrefixHeader.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PrefixHeader.pch; sourceTree = "<group>"; };
+		77CE693B309C595B000FBF31 /* AJMMapAdapter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJMMapAdapter.h; sourceTree = "<group>"; };
+		77CE693C309C595B000FBF31 /* AJMMapAdapter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJMMapAdapter.m; sourceTree = "<group>"; };
+		77CE6941309C5F29000FBF31 /* AJBDMapProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJBDMapProvider.h; sourceTree = "<group>"; };
+		77CE6942309C5F29000FBF31 /* AJBDMapProvider.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJBDMapProvider.m; sourceTree = "<group>"; };
+		77CE6944309C623E000FBF31 /* AJBDMapSrcProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJBDMapSrcProvider.h; sourceTree = "<group>"; };
+		77CE6945309C623E000FBF31 /* AJBDMapSrcProvider.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJBDMapSrcProvider.m; sourceTree = "<group>"; };
+		77CE6AE3309C68FA000FBF31 /* GCJ02.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = GCJ02.json; sourceTree = "<group>"; };
+		77CE6BE4309C6FD7000FBF31 /* AJMBaseController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJMBaseController.h; sourceTree = "<group>"; };
+		77CE6BE5309C6FD7000FBF31 /* AJMBaseController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJMBaseController.m; sourceTree = "<group>"; };
+		77CE6BE7309C7005000FBF31 /* AJMNavigationController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJMNavigationController.h; sourceTree = "<group>"; };
+		77CE6BE8309C7005000FBF31 /* AJMNavigationController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJMNavigationController.m; sourceTree = "<group>"; };
+		77CE6BEA309C702E000FBF31 /* AJMTabBarController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJMTabBarController.h; sourceTree = "<group>"; };
+		77CE6BEB309C702E000FBF31 /* AJMTabBarController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJMTabBarController.m; sourceTree = "<group>"; };
+		77CE6BFF309C89E0000FBF31 /* AJMNetCoreProvider.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AJMNetCoreProvider.h; sourceTree = "<group>"; };
+		77CE6C00309C89E0000FBF31 /* AJMNetCoreProvider.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AJMNetCoreProvider.m; sourceTree = "<group>"; };
+		8311F8FA3604934D25F2FDF6 /* Pods-Ajme-AjmeUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ajme-AjmeUITests.release.xcconfig"; path = "Target Support Files/Pods-Ajme-AjmeUITests/Pods-Ajme-AjmeUITests.release.xcconfig"; sourceTree = "<group>"; };
+		9BC1800A6477D0A333BF737D /* Pods_Ajme_AjmeUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Ajme_AjmeUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D11315B5D71C70E2CEA213D /* Pods-Ajme.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ajme.release.xcconfig"; path = "Target Support Files/Pods-Ajme/Pods-Ajme.release.xcconfig"; sourceTree = "<group>"; };
+		A591DD20002426F5DEE8779C /* Pods-Ajme-AjmeUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Ajme-AjmeUITests.debug.xcconfig"; path = "Target Support Files/Pods-Ajme-AjmeUITests/Pods-Ajme-AjmeUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		B47D75C1E018239F3BBDAF80 /* Pods_AjmeTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AjmeTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		776DE54D309B2DCE00CED2D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				770A0B9030AA9E2000868D61 /* AJMapManager.framework in Frameworks */,
+				B25FBB9B537CEC93E10F1671 /* Pods_Ajme.framework in Frameworks */,
+				770A0BAB30AAA2F300868D61 /* AJNetworkCore.xcframework in Frameworks */,
+				770A0BAA30AAA29D00868D61 /* AJNetConf.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		776DE568309B2DD000CED2D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E57DA1D26707CA7DF32FF52 /* Pods_AjmeTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		776DE572309B2DD000CED2D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EC32187D953C11A1689A5B8C /* Pods_Ajme_AjmeUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3399F572FB446596D410E9BC /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2AB5B3E66A25D4C649E081CF /* Pods-Ajme.debug.xcconfig */,
+				9D11315B5D71C70E2CEA213D /* Pods-Ajme.release.xcconfig */,
+				A591DD20002426F5DEE8779C /* Pods-Ajme-AjmeUITests.debug.xcconfig */,
+				8311F8FA3604934D25F2FDF6 /* Pods-Ajme-AjmeUITests.release.xcconfig */,
+				0C5A85B03388084716CFC953 /* Pods-AjmeTests.debug.xcconfig */,
+				73B6C6A7F8144B582052F444 /* Pods-AjmeTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		3C70E568CEA109B49D939561 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5601CB2EB4930C7DBBB5B789 /* Pods_Ajme.framework */,
+				9BC1800A6477D0A333BF737D /* Pods_Ajme_AjmeUITests.framework */,
+				B47D75C1E018239F3BBDAF80 /* Pods_AjmeTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		773D98C9309DBE900099BB9F /* Extention */ = {
+			isa = PBXGroup;
+			children = (
+				770A0B8830AA919200868D61 /* UIFont+brand.h */,
+				770A0B8930AA919200868D61 /* UIFont+brand.m */,
+				770A0B8B30AA97B000868D61 /* UIColor+brand.h */,
+				770A0B8C30AA97B000868D61 /* UIColor+brand.m */,
+			);
+			path = Extention;
+			sourceTree = "<group>";
+		};
+		773D98CA309DBEB20099BB9F /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		773D98D3309DC57E0099BB9F /* font */ = {
+			isa = PBXGroup;
+			children = (
+				773D98CE309DC57E0099BB9F /* Inter-Black.ttf */,
+				773D98CF309DC57E0099BB9F /* Inter-Bold.ttf */,
+				773D98D0309DC57E0099BB9F /* Inter-Light.ttf */,
+				773D98D1309DC57E0099BB9F /* Inter-Medium.ttf */,
+				773D98D2309DC57E0099BB9F /* Inter-Regular.ttf */,
+			);
+			path = font;
+			sourceTree = "<group>";
+		};
+		776DE547309B2DCE00CED2D9 = {
+			isa = PBXGroup;
+			children = (
+				776DE6F3309B317100CED2D9 /* Ajme */,
+				776DE700309B317B00CED2D9 /* AjmeTests */,
+				776DE6FD309B317B00CED2D9 /* AjmeUITests */,
+				776DE551309B2DCE00CED2D9 /* Products */,
+				3399F572FB446596D410E9BC /* Pods */,
+				3C70E568CEA109B49D939561 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		776DE551309B2DCE00CED2D9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				776DE550309B2DCE00CED2D9 /* Ajme.app */,
+				776DE56B309B2DD000CED2D9 /* AjmeTests.xctest */,
+				776DE575309B2DD000CED2D9 /* AjmeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		776DE6D0309B317100CED2D9 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				776DE702309B35EA00CED2D9 /* Models */,
+				776DE703309B35EA00CED2D9 /* UseCases */,
+				776DE704309B35EA00CED2D9 /* Views */,
+				776DE705309B35EA00CED2D9 /* ViewModels */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		776DE6D1309B317100CED2D9 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				770A0B9430AA9ECB00868D61 /* SMDLoginController.h */,
+				770A0B9530AA9ECB00868D61 /* SMDLoginController.m */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		776DE6D2309B317100CED2D9 /* Message */ = {
+			isa = PBXGroup;
+			children = (
+				770A0B9730AA9EDB00868D61 /* SMDMessageController.h */,
+				770A0B9830AA9EDB00868D61 /* SMDMessageController.m */,
+			);
+			path = Message;
+			sourceTree = "<group>";
+		};
+		776DE6D3309B317100CED2D9 /* Order */ = {
+			isa = PBXGroup;
+			children = (
+				770A0B9A30AA9EEC00868D61 /* SMDOrderController.h */,
+				770A0B9B30AA9EEC00868D61 /* SMDOrderController.m */,
+			);
+			path = Order;
+			sourceTree = "<group>";
+		};
+		776DE6D4309B317100CED2D9 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				770A0B9D30AA9EFF00868D61 /* SMDProfileController.h */,
+				770A0B9E30AA9EFF00868D61 /* SMDProfileController.m */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		776DE6D5309B317100CED2D9 /* Web */ = {
+			isa = PBXGroup;
+			children = (
+				770A0BA630AA9F6000868D61 /* SMDBaseWebController.h */,
+				770A0BA730AA9F6000868D61 /* SMDBaseWebController.m */,
+			);
+			path = Web;
+			sourceTree = "<group>";
+		};
+		776DE6D6309B317100CED2D9 /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				77CE6730309C3934000FBF31 /* Base */,
+				776DE6D0309B317100CED2D9 /* Home */,
+				776DE6D1309B317100CED2D9 /* Login */,
+				776DE6D2309B317100CED2D9 /* Message */,
+				776DE6D3309B317100CED2D9 /* Order */,
+				776DE6D4309B317100CED2D9 /* Profile */,
+				776DE6D5309B317100CED2D9 /* Web */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		776DE6D7309B317100CED2D9 /* ThirdParty */ = {
+			isa = PBXGroup;
+			children = (
+				770A0BA930AAA29D00868D61 /* AJNetConf.framework */,
+				7770D37F309D3A7E00FF4DE3 /* AJNetAdapter */,
+				770A0B8F30AA9E2000868D61 /* AJMapManager.framework */,
+				77CE682F309C4216000FBF31 /* AJNetworkCore.xcframework */,
+			);
+			path = ThirdParty;
+			sourceTree = "<group>";
+		};
+		776DE6D8309B317100CED2D9 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				77CE6935309C4EF6000FBF31 /* AJMAnalyticsAdapter.h */,
+				77CE6936309C4EF6000FBF31 /* AJMAnalyticsAdapter.m */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		776DE6D9309B317100CED2D9 /* Messaging */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Messaging;
+			sourceTree = "<group>";
+		};
+		776DE6DA309B317100CED2D9 /* Image */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Image;
+			sourceTree = "<group>";
+		};
+		776DE6DB309B317100CED2D9 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				77CE693B309C595B000FBF31 /* AJMMapAdapter.h */,
+				77CE693C309C595B000FBF31 /* AJMMapAdapter.m */,
+				77CE6941309C5F29000FBF31 /* AJBDMapProvider.h */,
+				77CE6942309C5F29000FBF31 /* AJBDMapProvider.m */,
+				77CE6944309C623E000FBF31 /* AJBDMapSrcProvider.h */,
+				77CE6945309C623E000FBF31 /* AJBDMapSrcProvider.m */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		776DE6DC309B317100CED2D9 /* Payment */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Payment;
+			sourceTree = "<group>";
+		};
+		776DE6DD309B317100CED2D9 /* Push */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Push;
+			sourceTree = "<group>";
+		};
+		776DE6DE309B317100CED2D9 /* Adapters */ = {
+			isa = PBXGroup;
+			children = (
+				776DE6D8309B317100CED2D9 /* Analytics */,
+				776DE6D9309B317100CED2D9 /* Messaging */,
+				776DE6DA309B317100CED2D9 /* Image */,
+				776DE6DB309B317100CED2D9 /* Map */,
+				776DE6DC309B317100CED2D9 /* Payment */,
+				776DE6DD309B317100CED2D9 /* Push */,
+			);
+			path = Adapters;
+			sourceTree = "<group>";
+		};
+		776DE6EC309B317100CED2D9 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				776DE6DF309B317100CED2D9 /* AppDelegate.h */,
+				776DE6E0309B317100CED2D9 /* AppDelegate.m */,
+				776DE6E1309B317100CED2D9 /* Assets.xcassets */,
+				776DE6E2309B317100CED2D9 /* Info.plist */,
+				776DE6E4309B317100CED2D9 /* LaunchScreen.storyboard */,
+				776DE6E5309B317100CED2D9 /* main.m */,
+				776DE6E7309B317100CED2D9 /* Main.storyboard */,
+				776DE6E8309B317100CED2D9 /* SceneDelegate.h */,
+				776DE6E9309B317100CED2D9 /* SceneDelegate.m */,
+				776DE6EA309B317100CED2D9 /* ViewController.h */,
+				776DE6EB309B317100CED2D9 /* ViewController.m */,
+				77CE6938309C56E1000FBF31 /* PrefixHeader.pch */,
+				770A0BAD30AB41E300868D61 /* SMDStatusVModel.h */,
+				770A0BAE30AB41E300868D61 /* SMDStatusVModel.m */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		776DE6ED309B317100CED2D9 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		776DE6EE309B317100CED2D9 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				773D97C8309DBAAD0099BB9F /* AJMEmptyView.h */,
+				773D97C9309DBAAD0099BB9F /* AJMEmptyView.m */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		776DE6EF309B317100CED2D9 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		776DE6F0309B317100CED2D9 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				77CE6BFF309C89E0000FBF31 /* AJMNetCoreProvider.h */,
+				77CE6C00309C89E0000FBF31 /* AJMNetCoreProvider.m */,
+				773D97C2309D7C480099BB9F /* AJNetStatusMonitor.h */,
+				773D97C3309D7C480099BB9F /* AJNetStatusMonitor.m */,
+				773D97C5309D83DF0099BB9F /* AJNetCoreAdapter.h */,
+				773D97C6309D83DF0099BB9F /* AJNetCoreAdapter.m */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		776DE6F1309B317100CED2D9 /* LocalData */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = LocalData;
+			sourceTree = "<group>";
+		};
+		776DE6F2309B317100CED2D9 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				773D98CA309DBEB20099BB9F /* Utils */,
+				773D98C9309DBE900099BB9F /* Extention */,
+				77CE6831309C449D000FBF31 /* Config */,
+				776DE6ED309B317100CED2D9 /* Auth */,
+				776DE6EE309B317100CED2D9 /* UI */,
+				776DE6EF309B317100CED2D9 /* Logging */,
+				776DE6F0309B317100CED2D9 /* Network */,
+				776DE6F1309B317100CED2D9 /* LocalData */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		776DE6F3309B317100CED2D9 /* Ajme */ = {
+			isa = PBXGroup;
+			children = (
+				77CE6AE4309C68FA000FBF31 /* Source */,
+				776DE6D6309B317100CED2D9 /* Modules */,
+				776DE6F2309B317100CED2D9 /* Core */,
+				776DE6D7309B317100CED2D9 /* ThirdParty */,
+				776DE6DE309B317100CED2D9 /* Adapters */,
+				776DE6EC309B317100CED2D9 /* Main */,
+			);
+			path = Ajme;
+			sourceTree = "<group>";
+		};
+		776DE6FD309B317B00CED2D9 /* AjmeUITests */ = {
+			isa = PBXGroup;
+			children = (
+				776DE6FC309B317B00CED2D9 /* AjmeUITests.m */,
+			);
+			path = AjmeUITests;
+			sourceTree = "<group>";
+		};
+		776DE700309B317B00CED2D9 /* AjmeTests */ = {
+			isa = PBXGroup;
+			children = (
+				776DE6FF309B317B00CED2D9 /* AjmeTests.m */,
+			);
+			path = AjmeTests;
+			sourceTree = "<group>";
+		};
+		776DE702309B35EA00CED2D9 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		776DE703309B35EA00CED2D9 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		776DE704309B35EA00CED2D9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				770A0B9130AA9EB200868D61 /* SMDHomeController.h */,
+				770A0B9230AA9EB200868D61 /* SMDHomeController.m */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		776DE705309B35EA00CED2D9 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7770D343309D3A7E00FF4DE3 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				7770D341309D3A7E00FF4DE3 /* AJNetAuthenticationProvider.m */,
+				7770D342309D3A7E00FF4DE3 /* AJNetTokenStore.m */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		7770D346309D3A7E00FF4DE3 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				7770D345309D3A7E00FF4DE3 /* AJAPIHostResolver.m */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		7770D348309D3A7E00FF4DE3 /* Coverage */ = {
+			isa = PBXGroup;
+			children = (
+				7770D347309D3A7E00FF4DE3 /* AJNetAPICoverageRegistry.m */,
+			);
+			path = Coverage;
+			sourceTree = "<group>";
+		};
+		7770D34A309D3A7E00FF4DE3 /* Interceptor */ = {
+			isa = PBXGroup;
+			children = (
+				7770D349309D3A7E00FF4DE3 /* AJNetHeaderInterceptor.m */,
+			);
+			path = Interceptor;
+			sourceTree = "<group>";
+		};
+		7770D365309D3A7E00FF4DE3 /* Public */ = {
+			isa = PBXGroup;
+			children = (
+				7770D34B309D3A7E00FF4DE3 /* AJBusinessAdapter.h */,
+				7770D34C309D3A7E00FF4DE3 /* AJNetAPICoverageRegistry.h */,
+				7770D34D309D3A7E00FF4DE3 /* AJNetAuthenticationProvider.h */,
+				7770D34E309D3A7E00FF4DE3 /* AJNetAuthMoudelService.h */,
+				7770D34F309D3A7E00FF4DE3 /* AJNetBlacklistMoudelService.h */,
+				7770D350309D3A7E00FF4DE3 /* AJAPIBusinessResponse.h */,
+				7770D351309D3A7E00FF4DE3 /* AJNetComplaintService.h */,
+				7770D352309D3A7E00FF4DE3 /* AJNetSettingsMoudelService.h */,
+				7770D353309D3A7E00FF4DE3 /* AJNetCouponMoudelService.h */,
+				7770D354309D3A7E00FF4DE3 /* AJNetDiagnosticsService.h */,
+				7770D356309D3A7E00FF4DE3 /* AJNetHeaderInterceptor.h */,
+				7770D357309D3A7E00FF4DE3 /* AJAPIHostResolver.h */,
+				7770D358309D3A7E00FF4DE3 /* AJNetMapMoudelService.h */,
+				7770D359309D3A7E00FF4DE3 /* AJNetMessageMoudelService.h */,
+				7770D35A309D3A7E00FF4DE3 /* AJAPIModelMapper.h */,
+				7770D35B309D3A7E00FF4DE3 /* AJNetOrderMoudelService.h */,
+				7770D35C309D3A7E00FF4DE3 /* AJAPIRequestFactory.h */,
+				7770D35D309D3A7E00FF4DE3 /* AJAPIResponseValidator.h */,
+				7770D35E309D3A7E00FF4DE3 /* AJNetSafetyContactService.h */,
+				7770D35F309D3A7E00FF4DE3 /* AJNetSafetyMediaService.h */,
+				7770D360309D3A7E00FF4DE3 /* AJAPIService.h */,
+				7770D361309D3A7E00FF4DE3 /* AJNetTokenStore.h */,
+				7770D362309D3A7E00FF4DE3 /* AJAPIURLResolver.h */,
+				7770D363309D3A7E00FF4DE3 /* AJNetUserMoudelService.h */,
+				7770D364309D3A7E00FF4DE3 /* AJNetWalletMoudelService.h */,
+			);
+			path = Public;
+			sourceTree = "<group>";
+		};
+		7770D367309D3A7E00FF4DE3 /* Request */ = {
+			isa = PBXGroup;
+			children = (
+				7770D366309D3A7E00FF4DE3 /* AJAPIRequestFactory.m */,
+			);
+			path = Request;
+			sourceTree = "<group>";
+		};
+		7770D36A309D3A7E00FF4DE3 /* Response */ = {
+			isa = PBXGroup;
+			children = (
+				7770D368309D3A7E00FF4DE3 /* AJAPIBusinessResponse.m */,
+				7770D369309D3A7E00FF4DE3 /* AJAPIResponseValidator.m */,
+			);
+			path = Response;
+			sourceTree = "<group>";
+		};
+		7770D36C309D3A7E00FF4DE3 /* Serialization */ = {
+			isa = PBXGroup;
+			children = (
+				7770D36B309D3A7E00FF4DE3 /* AJAPIModelMapper.m */,
+			);
+			path = Serialization;
+			sourceTree = "<group>";
+		};
+		7770D37C309D3A7E00FF4DE3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				7770D36D309D3A7E00FF4DE3 /* AJNetAuthMoudelService.m */,
+				7770D36E309D3A7E00FF4DE3 /* AJNetBlacklistMoudelService.m */,
+				7770D36F309D3A7E00FF4DE3 /* AJNetComplaintService.m */,
+				7770D370309D3A7E00FF4DE3 /* AJNetSettingsMoudelService.m */,
+				7770D371309D3A7E00FF4DE3 /* AJNetCouponMoudelService.m */,
+				7770D372309D3A7E00FF4DE3 /* AJNetDiagnosticsService.m */,
+				7770D373309D3A7E00FF4DE3 /* AJNetMapMoudelService.m */,
+				7770D374309D3A7E00FF4DE3 /* AJNetMessageMoudelService.m */,
+				7770D375309D3A7E00FF4DE3 /* AJNetOrderMoudelService.m */,
+				7770D376309D3A7E00FF4DE3 /* AJNetSafetyContactService.m */,
+				7770D377309D3A7E00FF4DE3 /* AJNetSafetyMediaService.m */,
+				7770D378309D3A7E00FF4DE3 /* AJHajiMeServiceSupport.h */,
+				7770D379309D3A7E00FF4DE3 /* AJHajiMeServiceSupport.m */,
+				7770D37A309D3A7E00FF4DE3 /* AJNetUserMoudelService.m */,
+				7770D37B309D3A7E00FF4DE3 /* AJNetWalletMoudelService.m */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		7770D37E309D3A7E00FF4DE3 /* URL */ = {
+			isa = PBXGroup;
+			children = (
+				7770D37D309D3A7E00FF4DE3 /* AJAPIURLResolver.m */,
+			);
+			path = URL;
+			sourceTree = "<group>";
+		};
+		7770D37F309D3A7E00FF4DE3 /* AJNetAdapter */ = {
+			isa = PBXGroup;
+			children = (
+				7770D343309D3A7E00FF4DE3 /* Authentication */,
+				7770D346309D3A7E00FF4DE3 /* Configuration */,
+				7770D348309D3A7E00FF4DE3 /* Coverage */,
+				7770D34A309D3A7E00FF4DE3 /* Interceptor */,
+				7770D365309D3A7E00FF4DE3 /* Public */,
+				7770D367309D3A7E00FF4DE3 /* Request */,
+				7770D36A309D3A7E00FF4DE3 /* Response */,
+				7770D36C309D3A7E00FF4DE3 /* Serialization */,
+				7770D37C309D3A7E00FF4DE3 /* Services */,
+				7770D37E309D3A7E00FF4DE3 /* URL */,
+			);
+			path = AJNetAdapter;
+			sourceTree = "<group>";
+		};
+		77CE6730309C3934000FBF31 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				77CE6BE4309C6FD7000FBF31 /* AJMBaseController.h */,
+				77CE6BE5309C6FD7000FBF31 /* AJMBaseController.m */,
+				77CE6BE7309C7005000FBF31 /* AJMNavigationController.h */,
+				77CE6BE8309C7005000FBF31 /* AJMNavigationController.m */,
+				77CE6BEA309C702E000FBF31 /* AJMTabBarController.h */,
+				77CE6BEB309C702E000FBF31 /* AJMTabBarController.m */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		77CE6831309C449D000FBF31 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				77CE6832309C44BD000FBF31 /* AJMAppConfig.h */,
+				77CE6833309C44BD000FBF31 /* AJMAppConfig.m */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		77CE6AE4309C68FA000FBF31 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				773D98D3309DC57E0099BB9F /* font */,
+				77CE6AE3309C68FA000FBF31 /* GCJ02.json */,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		776DE54F309B2DCE00CED2D9 /* Ajme */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 776DE57C309B2DD000CED2D9 /* Build configuration list for PBXNativeTarget "Ajme" */;
+			buildPhases = (
+				16ABFC611E3EDD26668FE0A0 /* [CP] Check Pods Manifest.lock */,
+				776DE54C309B2DCE00CED2D9 /* Sources */,
+				776DE54D309B2DCE00CED2D9 /* Frameworks */,
+				776DE54E309B2DCE00CED2D9 /* Resources */,
+				F87E46FA1411AFBDFF28649C /* [CP] Copy Pods Resources */,
+				31F67678310C13BCB3515C60 /* [CP] Embed Pods Frameworks */,
+				77CE6C03309C89E0000FBF31 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Ajme;
+			productName = Ajme;
+			productReference = 776DE550309B2DCE00CED2D9 /* Ajme.app */;
+			productType = "com.apple.product-type.application";
+		};
+		776DE56A309B2DD000CED2D9 /* AjmeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 776DE581309B2DD000CED2D9 /* Build configuration list for PBXNativeTarget "AjmeTests" */;
+			buildPhases = (
+				1B2FED4B0391BB04D79D875C /* [CP] Check Pods Manifest.lock */,
+				776DE567309B2DD000CED2D9 /* Sources */,
+				776DE568309B2DD000CED2D9 /* Frameworks */,
+				776DE569309B2DD000CED2D9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				776DE56D309B2DD000CED2D9 /* PBXTargetDependency */,
+			);
+			name = AjmeTests;
+			productName = AjmeTests;
+			productReference = 776DE56B309B2DD000CED2D9 /* AjmeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		776DE574309B2DD000CED2D9 /* AjmeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 776DE584309B2DD000CED2D9 /* Build configuration list for PBXNativeTarget "AjmeUITests" */;
+			buildPhases = (
+				0D8CE41B3F89E7E54C391AF0 /* [CP] Check Pods Manifest.lock */,
+				776DE571309B2DD000CED2D9 /* Sources */,
+				776DE572309B2DD000CED2D9 /* Frameworks */,
+				776DE573309B2DD000CED2D9 /* Resources */,
+				9C56127D583AA3800F75AA7C /* [CP] Copy Pods Resources */,
+				DAF03269347E3D71C9EE4B33 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				776DE577309B2DD000CED2D9 /* PBXTargetDependency */,
+			);
+			name = AjmeUITests;
+			productName = AjmeUITests;
+			productReference = 776DE575309B2DD000CED2D9 /* AjmeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		776DE548309B2DCE00CED2D9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				CLASSPREFIX = AJM;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					776DE54F309B2DCE00CED2D9 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					776DE56A309B2DD000CED2D9 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 776DE54F309B2DCE00CED2D9;
+					};
+					776DE574309B2DD000CED2D9 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 776DE54F309B2DCE00CED2D9;
+					};
+				};
+			};
+			buildConfigurationList = 776DE54B309B2DCE00CED2D9 /* Build configuration list for PBXProject "Ajme" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 776DE547309B2DCE00CED2D9;
+			minimizedProjectReferenceProxies = 1;
+			productRefGroup = 776DE551309B2DCE00CED2D9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				776DE54F309B2DCE00CED2D9 /* Ajme */,
+				776DE56A309B2DD000CED2D9 /* AjmeTests */,
+				776DE574309B2DD000CED2D9 /* AjmeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		776DE54E309B2DCE00CED2D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77CE6AE5309C68FA000FBF31 /* GCJ02.json in Resources */,
+				773D98D4309DC57E0099BB9F /* Inter-Regular.ttf in Resources */,
+				773D98D5309DC57E0099BB9F /* Inter-Medium.ttf in Resources */,
+				773D98D6309DC57E0099BB9F /* Inter-Light.ttf in Resources */,
+				773D98D7309DC57E0099BB9F /* Inter-Black.ttf in Resources */,
+				773D98D8309DC57E0099BB9F /* Inter-Bold.ttf in Resources */,
+				776DE6F8309B317100CED2D9 /* Assets.xcassets in Resources */,
+				776DE6FA309B317100CED2D9 /* LaunchScreen.storyboard in Resources */,
+				776DE6FB309B317100CED2D9 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		776DE569309B2DD000CED2D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		776DE573309B2DD000CED2D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0D8CE41B3F89E7E54C391AF0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Ajme-AjmeUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		16ABFC611E3EDD26668FE0A0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Ajme-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		1B2FED4B0391BB04D79D875C /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AjmeTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		31F67678310C13BCB3515C60 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ajme/Pods-Ajme-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ajme/Pods-Ajme-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Ajme/Pods-Ajme-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9C56127D583AA3800F75AA7C /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ajme-AjmeUITests/Pods-Ajme-AjmeUITests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ajme-AjmeUITests/Pods-Ajme-AjmeUITests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Ajme-AjmeUITests/Pods-Ajme-AjmeUITests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DAF03269347E3D71C9EE4B33 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ajme-AjmeUITests/Pods-Ajme-AjmeUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ajme-AjmeUITests/Pods-Ajme-AjmeUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Ajme-AjmeUITests/Pods-Ajme-AjmeUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F87E46FA1411AFBDFF28649C /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ajme/Pods-Ajme-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Ajme/Pods-Ajme-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Ajme/Pods-Ajme-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		776DE54C309B2DCE00CED2D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77CE6834309C44BD000FBF31 /* AJMAppConfig.m in Sources */,
+				77CE6C01309C89E0000FBF31 /* AJMNetCoreProvider.m in Sources */,
+				770A0BA830AA9F6000868D61 /* SMDBaseWebController.m in Sources */,
+				776DE6F4309B317100CED2D9 /* AppDelegate.m in Sources */,
+				77CE6946309C623E000FBF31 /* AJBDMapSrcProvider.m in Sources */,
+				776DE6F5309B317100CED2D9 /* main.m in Sources */,
+				770A0B9C30AA9EEC00868D61 /* SMDOrderController.m in Sources */,
+				77CE6BEC309C702E000FBF31 /* AJMTabBarController.m in Sources */,
+				77CE693D309C595B000FBF31 /* AJMMapAdapter.m in Sources */,
+				770A0B9330AA9EB200868D61 /* SMDHomeController.m in Sources */,
+				776DE6F6309B317100CED2D9 /* SceneDelegate.m in Sources */,
+				770A0B9F30AA9EFF00868D61 /* SMDProfileController.m in Sources */,
+				7770D380309D3A7E00FF4DE3 /* AJNetSettingsMoudelService.m in Sources */,
+				7770D381309D3A7E00FF4DE3 /* AJNetCouponMoudelService.m in Sources */,
+				7770D382309D3A7E00FF4DE3 /* AJNetMessageMoudelService.m in Sources */,
+				773D97CA309DBAAD0099BB9F /* AJMEmptyView.m in Sources */,
+				7770D383309D3A7E00FF4DE3 /* AJAPIResponseValidator.m in Sources */,
+				7770D384309D3A7E00FF4DE3 /* AJNetWalletMoudelService.m in Sources */,
+				7770D385309D3A7E00FF4DE3 /* AJNetSafetyContactService.m in Sources */,
+				7770D386309D3A7E00FF4DE3 /* AJAPIHostResolver.m in Sources */,
+				7770D387309D3A7E00FF4DE3 /* AJNetAuthMoudelService.m in Sources */,
+				773D97C7309D83DF0099BB9F /* AJNetCoreAdapter.m in Sources */,
+				770A0BAF30AB41E300868D61 /* SMDStatusVModel.m in Sources */,
+				770A0B9930AA9EDB00868D61 /* SMDMessageController.m in Sources */,
+				7770D388309D3A7E00FF4DE3 /* AJAPIURLResolver.m in Sources */,
+				7770D389309D3A7E00FF4DE3 /* AJNetAPICoverageRegistry.m in Sources */,
+				7770D38A309D3A7E00FF4DE3 /* AJNetSafetyMediaService.m in Sources */,
+				7770D38B309D3A7E00FF4DE3 /* AJNetDiagnosticsService.m in Sources */,
+				7770D38C309D3A7E00FF4DE3 /* AJNetHeaderInterceptor.m in Sources */,
+				7770D38D309D3A7E00FF4DE3 /* AJAPIBusinessResponse.m in Sources */,
+				7770D38E309D3A7E00FF4DE3 /* AJAPIRequestFactory.m in Sources */,
+				7770D38F309D3A7E00FF4DE3 /* AJAPIModelMapper.m in Sources */,
+				773D97C4309D7C480099BB9F /* AJNetStatusMonitor.m in Sources */,
+				7770D391309D3A7E00FF4DE3 /* AJNetUserMoudelService.m in Sources */,
+				7770D392309D3A7E00FF4DE3 /* AJNetComplaintService.m in Sources */,
+				7770D393309D3A7E00FF4DE3 /* AJNetAuthenticationProvider.m in Sources */,
+				770A0B8A30AA919200868D61 /* UIFont+brand.m in Sources */,
+				770A0B9630AA9ECB00868D61 /* SMDLoginController.m in Sources */,
+				7770D394309D3A7E00FF4DE3 /* AJNetMapMoudelService.m in Sources */,
+				7770D395309D3A7E00FF4DE3 /* AJHajiMeServiceSupport.m in Sources */,
+				7770D396309D3A7E00FF4DE3 /* AJNetBlacklistMoudelService.m in Sources */,
+				7770D397309D3A7E00FF4DE3 /* AJNetOrderMoudelService.m in Sources */,
+				7770D398309D3A7E00FF4DE3 /* AJNetTokenStore.m in Sources */,
+				776DE6F7309B317100CED2D9 /* ViewController.m in Sources */,
+				77CE6BE9309C7005000FBF31 /* AJMNavigationController.m in Sources */,
+				77CE6943309C5F29000FBF31 /* AJBDMapProvider.m in Sources */,
+				770A0B8D30AA97B000868D61 /* UIColor+brand.m in Sources */,
+				77CE6937309C4EF6000FBF31 /* AJMAnalyticsAdapter.m in Sources */,
+				77CE6BE6309C6FD7000FBF31 /* AJMBaseController.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		776DE567309B2DD000CED2D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				776DE701309B317B00CED2D9 /* AjmeTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		776DE571309B2DD000CED2D9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				776DE6FE309B317B00CED2D9 /* AjmeUITests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		776DE56D309B2DD000CED2D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 776DE54F309B2DCE00CED2D9 /* Ajme */;
+			targetProxy = 776DE56C309B2DD000CED2D9 /* PBXContainerItemProxy */;
+		};
+		776DE577309B2DD000CED2D9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 776DE54F309B2DCE00CED2D9 /* Ajme */;
+			targetProxy = 776DE576309B2DD000CED2D9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		776DE6E4309B317100CED2D9 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				776DE6E3309B317100CED2D9 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		776DE6E7309B317100CED2D9 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				776DE6E6309B317100CED2D9 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		776DE57D309B2DD000CED2D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2AB5B3E66A25D4C649E081CF /* Pods-Ajme.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = VZ65995J7V;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Ajme/ThirdParty",
+				);
+				GCC_PREFIX_HEADER = Ajme/Main/PrefixHeader.pch;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Ajme/Main/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "哈吉";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hajime.customer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = hajime_hk;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		776DE57E309B2DD000CED2D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9D11315B5D71C70E2CEA213D /* Pods-Ajme.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = VZ65995J7V;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Ajme/ThirdParty",
+				);
+				GCC_PREFIX_HEADER = Ajme/Main/PrefixHeader.pch;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Ajme/Main/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "哈吉";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hajime.customer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = hajime_hk;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		776DE57F309B2DD000CED2D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		776DE580309B2DD000CED2D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		776DE582309B2DD000CED2D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0C5A85B03388084716CFC953 /* Pods-AjmeTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AjmeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ajme.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ajme";
+			};
+			name = Debug;
+		};
+		776DE583309B2DD000CED2D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 73B6C6A7F8144B582052F444 /* Pods-AjmeTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AjmeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Ajme.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Ajme";
+			};
+			name = Release;
+		};
+		776DE585309B2DD000CED2D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A591DD20002426F5DEE8779C /* Pods-Ajme-AjmeUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AjmeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Ajme;
+			};
+			name = Debug;
+		};
+		776DE586309B2DD000CED2D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8311F8FA3604934D25F2FDF6 /* Pods-Ajme-AjmeUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.AjmeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Ajme;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		776DE54B309B2DCE00CED2D9 /* Build configuration list for PBXProject "Ajme" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				776DE57F309B2DD000CED2D9 /* Debug */,
+				776DE580309B2DD000CED2D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		776DE57C309B2DD000CED2D9 /* Build configuration list for PBXNativeTarget "Ajme" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				776DE57D309B2DD000CED2D9 /* Debug */,
+				776DE57E309B2DD000CED2D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		776DE581309B2DD000CED2D9 /* Build configuration list for PBXNativeTarget "AjmeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				776DE582309B2DD000CED2D9 /* Debug */,
+				776DE583309B2DD000CED2D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		776DE584309B2DD000CED2D9 /* Build configuration list for PBXNativeTarget "AjmeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				776DE585309B2DD000CED2D9 /* Debug */,
+				776DE586309B2DD000CED2D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 776DE548309B2DCE00CED2D9 /* Project object */;
+}
