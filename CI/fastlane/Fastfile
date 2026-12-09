@@ -1,0 +1,229 @@
+# This file contains the fastlane.tools configuration
+# You can find the documentation at https://docs.fastlane.tools
+#
+# For a list of all available actions, check out
+#
+#     https://docs.fastlane.tools/actions
+#
+# For a list of all available plugins, check out
+#
+#     https://docs.fastlane.tools/plugins/available-plugins
+#
+
+# Uncomment the line if you want fastlane to automatically update itself
+# update_fastlane
+
+default_platform(:ios)
+
+require "fileutils"
+require "shellwords"
+require "tmpdir"
+
+def upload_ipa_to_pgyer(ipa_path:, scheme:, options:)
+  api_key = options[:pgyer_api_key] || ENV["PGYER_API_KEY"]
+  UI.user_error!("未配置 PGYER_API_KEY，无法上传到蒲公英") if api_key.to_s.empty?
+
+  update_description = options[:pgyer_update_description] ||
+                       ENV["PGYER_UPDATE_DESCRIPTION"] ||
+                       "#{scheme} 自动打包 #{Time.now.strftime('%Y-%m-%d %H:%M:%S')}"
+
+  result = pgyer(
+    ipa: ipa_path,
+    api_key: api_key,
+    update_description: update_description
+  )
+
+  download_url = result && (result["appPgyerURL"] || result[:appPgyerURL])
+  UI.success("蒲公英下载地址: #{download_url}") if download_url
+  result
+end
+
+def upload_ipa_to_testflight(ipa_path:, scheme:, options:)
+  params = {
+    ipa: ipa_path,
+    app_identifier: "com.hajime.customer",
+    skip_submission: true,
+    skip_waiting_for_build_processing: true
+  }
+
+  username = options[:testflight_username] ||
+             ENV["TESTFLIGHT_USERNAME"] ||
+             ENV["FASTLANE_USER"]
+  params[:username] = username unless username.to_s.empty?
+
+  changelog = options[:testflight_changelog] ||
+              ENV["TESTFLIGHT_CHANGELOG"] ||
+              "#{scheme} 自动打包 #{Time.now.strftime('%Y-%m-%d %H:%M:%S')}"
+  params[:changelog] = changelog unless changelog.to_s.empty?
+
+  if ENV["ASC_KEY_ID"] && ENV["ASC_ISSUER_ID"] && ENV["ASC_KEY_FILEPATH"]
+    params[:api_key] = app_store_connect_api_key(
+      key_id: ENV["ASC_KEY_ID"],
+      issuer_id: ENV["ASC_ISSUER_ID"],
+      key_filepath: ENV["ASC_KEY_FILEPATH"],
+      in_house: false
+    )
+  end
+
+  upload_to_testflight(**params)
+  UI.success("TestFlight 上传完成: #{ipa_path}")
+end
+
+def upload_ipa_to_app_store_connect(ipa_path:, scheme:, options:)
+  params = {
+    ipa: ipa_path,
+    app_identifier: "com.hajime.customer",
+    skip_metadata: true,
+    skip_screenshots: true,
+    submit_for_review: false,
+    run_precheck_before_submit: false,
+    force: true
+  }
+
+  username = options[:app_store_username] ||
+             ENV["APP_STORE_USERNAME"] ||
+             ENV["FASTLANE_USER"]
+  params[:username] = username unless username.to_s.empty?
+
+  if ENV["ASC_KEY_ID"] && ENV["ASC_ISSUER_ID"] && ENV["ASC_KEY_FILEPATH"]
+    params[:api_key] = app_store_connect_api_key(
+      key_id: ENV["ASC_KEY_ID"],
+      issuer_id: ENV["ASC_ISSUER_ID"],
+      key_filepath: ENV["ASC_KEY_FILEPATH"],
+      in_house: false
+    )
+  end
+
+  upload_to_app_store(**params)
+  UI.success("App Store Connect 上传完成: #{ipa_path}")
+end
+
+def export_app_store_ipa(archive_path:, output_directory:, output_name:)
+  export_directory = Dir.mktmpdir("haji-testflight-export-")
+  export_options_path = File.join(export_directory, "ExportOptions.plist")
+
+  File.write(export_options_path, <<~PLIST)
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
+    <dict>
+      <key>method</key>
+      <string>app-store</string>
+      <key>teamID</key>
+      <string>VZ65995J7V</string>
+      <key>uploadSymbols</key>
+      <true/>
+    </dict>
+    </plist>
+  PLIST
+
+  command = [
+    "xcodebuild",
+    "-exportArchive",
+    "-archivePath", archive_path,
+    "-exportPath", export_directory,
+    "-exportOptionsPlist", export_options_path,
+    "-allowProvisioningUpdates"
+  ].map { |argument| Shellwords.escape(argument) }.join(" ")
+
+  sh(command)
+
+  exported_ipa = Dir[File.join(export_directory, "*.ipa")].first
+  UI.user_error!("App Store 导出未生成 IPA: #{archive_path}") if exported_ipa.nil?
+
+  final_ipa_path = File.join(output_directory, "#{output_name}.ipa")
+  FileUtils.mv(exported_ipa, final_ipa_path, force: true)
+  final_ipa_path
+ensure
+  FileUtils.remove_entry(export_directory) if export_directory && File.exist?(export_directory)
+end
+
+def package_ipa(scheme:, default_output_name:, options:)
+  export_method = (options[:export_method] || ENV["EXPORT_METHOD"] || "development").to_s
+  upload_channel = (options[:upload_channel] || ENV["UPLOAD_CHANNEL"] || "1").to_s
+  UI.user_error!("上传渠道无效，必须是 1、2 或 3") unless %w[1 2 3].include?(upload_channel)
+
+  needs_app_store_ipa = %w[2 3].include?(upload_channel)
+  export_method = "development" if needs_app_store_ipa
+  default_configuration = scheme == "haji_me_customer" ? "Debug" : "Release"
+  configuration = options[:configuration] ||
+                  ENV["BUILD_CONFIGURATION"] ||
+                  default_configuration
+  configuration = "Release" if needs_app_store_ipa
+  output_directory = File.expand_path(
+    options[:output_directory] || ENV["OUTPUT_DIRECTORY"] || "~/Desktop"
+  )
+  output_name = options[:output_name] || ENV["OUTPUT_NAME"] ||
+                "#{default_output_name}_#{Time.now.strftime('%Y%m%d_%H%M%S')}"
+  output_name = output_name.sub(/\.ipa\z/i, "")
+
+  FileUtils.mkdir_p(output_directory)
+  staging_directory = Dir.mktmpdir("#{default_output_name}-fastlane-")
+
+  begin
+    xcargs = "-allowProvisioningUpdates"
+
+    built_ipa_path = build_app(
+      workspace: "haji_me_customer.xcworkspace",
+      scheme: scheme,
+      configuration: configuration,
+      export_method: export_method,
+      export_team_id: "VZ65995J7V",
+      output_directory: staging_directory,
+      output_name: output_name,
+      clean: true,
+      xcargs: xcargs,
+      export_xcargs: "-allowProvisioningUpdates"
+    )
+
+    if needs_app_store_ipa
+      archive_path = Actions.lane_context[Fastlane::Actions::SharedValues::XCODEBUILD_ARCHIVE]
+      output_suffix = upload_channel == "2" ? "testflight" : "app_store_connect"
+      export_directory = upload_channel == "2" ? staging_directory : output_directory
+      final_ipa_path = export_app_store_ipa(
+        archive_path: archive_path,
+        output_directory: export_directory,
+        output_name: "#{output_name}_#{output_suffix}"
+      )
+
+      if upload_channel == "2"
+        UI.success("App Store 签名 IPA 已生成，仅用于 TestFlight 上传")
+        upload_ipa_to_testflight(ipa_path: final_ipa_path, scheme: scheme, options: options)
+        UI.success("TestFlight 上传完成，桌面不保留 IPA")
+        final_ipa_path = nil
+      else
+        UI.success("App Store 签名 IPA 已生成: #{final_ipa_path}")
+        upload_ipa_to_app_store_connect(ipa_path: final_ipa_path, scheme: scheme, options: options)
+      end
+    else
+      UI.success("Development IPA 已生成，仅用于蒲公英上传")
+      upload_ipa_to_pgyer(ipa_path: built_ipa_path, scheme: scheme, options: options)
+      UI.success("蒲公英上传完成，桌面不保留 IPA")
+      final_ipa_path = nil
+    end
+
+    final_ipa_path
+  ensure
+    FileUtils.remove_entry(staging_directory) if File.exist?(staging_directory)
+  end
+end
+
+platform :ios do
+  desc "Build a signed IPA and export it to the configured directory"
+  lane :build_ipa do |options|
+    package_ipa(
+      scheme: options[:scheme] || ENV["SCHEME"] || "haji_me_customer",
+      default_output_name: "haji_me_customer",
+      options: options
+    )
+  end
+
+  desc "Build the review Scheme IPA and export it to the configured directory"
+  lane :build_ipa_review do |options|
+    package_ipa(
+      scheme: options[:scheme] || ENV["SCHEME"] || "haji_me_customer_review",
+      default_output_name: "haji_me_customer_review",
+      options: options
+    )
+  end
+end
